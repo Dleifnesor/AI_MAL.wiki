@@ -1,7 +1,3 @@
-# AI_MAL Installation Guide for Kali Linux
-
-This guide will walk you through the process of installing and configuring AI_MAL on Kali Linux.
-
 ## Prerequisites
 
 AI_MAL requires the following:
